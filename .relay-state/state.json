@@ -1395,13 +1395,14 @@
     "2136986313479848325",
     "2137050848572362886",
     "2137050847603515777",
-    "2137287730824712335"
+    "2137287730824712335",
+    "2137363002848584171"
   ],
   "pendingTweetIds": [],
   "source": {
     "strategy": "list",
-    "lastSeenTweetId": "2137287730824712335"
+    "lastSeenTweetId": "2137363002848584171"
   },
   "baselineInitialized": true,
-  "lastSuccessfulSync": "2026-12-27T23:14:31.908Z"
+  "lastSuccessfulSync": "2026-12-28T02:54:18.511Z"
 }
